@@ -368,6 +368,7 @@
 ## AI tools <a id="ai"></a> 
 - [AI Color - Palette Generator](https://www.bairesdev.com/tools/ai-colors)
 - [Unstuck Study - Video to text and more](https://unstuckstudy.com/)
+- [Record to Notes](https://recordtonotes.com/) - Free private speech-to-text transcription that runs in your browser.
 
 ------------------------------------------------------------------------------------------------------------------
 
