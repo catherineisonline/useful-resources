@@ -339,6 +339,7 @@
   
 - [Unscreen](https://www.unscreen.com/)
 - [RemoveBG](https://www.remove.bg/)
+- [SpokesX Caption & SRT/VTT Pacing Checker - Client-side WebVTT/SRT subtitle readability & safe-zone QA](https://www.spokesx.com/tools/short-form-video-caption-pacing-checker)
 
   
 ------------------------------------------------------------------------------------------------------------------
