@@ -117,7 +117,7 @@
 ## API <a id="api"></a>
 - [Dummy JSON](https://dummyjson.com/docs)
 - [CurlShot - Website screenshot API (free tier)](https://curlshot.com/)
-- [Health Vietnam Open Medical API & Remote MCP - Zero-auth read-only clinical search, knowledge graph, and 37 stateless health calculators (OpenAPI 3.1 & Streamable HTTP MCP)](https://github.com/healthvietnam/healthvietnam.com)
+- [Health Vietnam Open Medical API & Remote MCP - Zero-auth read-only 8-language health search, knowledge graph, 60 stateless clinical calculators, and 52 health quiz methodologies (OpenAPI 3.1 & 12-tool Streamable HTTP MCP)](https://healthvietnam.com/en/ai-agent)
   
 
   
