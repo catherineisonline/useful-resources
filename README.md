@@ -219,6 +219,7 @@
 - [CSSGradient](https://cssgradient.io/)
 - [Color Box](https://colorbox.io/)
 - [ColorZilla](http://www.colorzilla.com/)
+- [HEX Code Finder from Image](https://z-ax.com/hexcolor/hex-code-finder-from-image/)
 ------------------------------------------------------------------------------------------------------------------
   ## Gradient Generators <a id="GradientGenerators"></a> 
 - <a href="https://www.css-gradient.com/"> CSS Gradient<a/>
