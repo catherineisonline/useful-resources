@@ -378,6 +378,7 @@ Resources for checking application behavior, cross-browser compatibility and acc
 | --- | --- |
 | [Can I Use](https://caniuse.com/) | Check browser support for web platform features. |
 | [Responsively App](https://responsively.app/) | Inspect responsive web layouts across different viewport sizes. |
+| [Prism](https://github.com/ThamaraiselvanS2005/prism) | Check whether translated labels clip at narrow widths and 200% text size, then compare wrapping with a single line. |
 
 ### Testing & accessibility references
 
