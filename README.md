@@ -10,7 +10,7 @@
   <a href="https://github.com/catherineisonline/useful-resources/pulls"><img src="https://img.shields.io/github/issues-pr/catherineisonline/useful-resources?style=flat&amp;label=Open%20PRs&amp;color=657080" alt="Open PRs"></a>
 </p>
 
-<p align="center"><strong>200+ links for practical work and learning. Free and freemium first.</strong></p>
+<p align="center"><strong>199 links for practical work and learning. Free and freemium first.</strong></p>
 <p align="center">
   <a href="#explore-by-category">Browse resources</a> · <a href="#contributing">Contribution guidelines</a> · <a href="https://github.com/catherineisonline/useful-resources/pulls">Suggest a resource</a>
 </p>
@@ -52,8 +52,6 @@ Learn new skills, practice what you know, and keep practical references within r
 | [Codecademy](https://www.codecademy.com/learn) | Interactive programming courses and learning paths. |
 | [Sololearn](https://www.sololearn.com/en/) | Learn programming languages through interactive lessons and exercises. |
 | [Atlassian University](https://university.atlassian.com/student/catalog) | Training and learning resources for Atlassian products. |
-| [BloomTech / Lambda School](https://learnworlds.bloomtech.com/course/beginning-your-coding-journey-html) | Introductory HTML course from the BloomTech learning catalog. |
-| [React course (video)](https://react2025.com/#course-overview) | Video course on React development. |
 
 ### Practice & interactive learning
 
@@ -81,11 +79,9 @@ Learn new skills, practice what you know, and keep practical references within r
 
 | Resource | Useful for |
 | --- | --- |
-| [Patterns.dev](https://www.patterns.dev/react) | React patterns and architectural techniques for frontend applications. |
 | [JS Visualizer](https://ui.dev/javascript-visualizer) | Visualize JavaScript execution and language behavior. |
 | [Operator Lookup](https://www.joshwcomeau.com/operator-lookup/) | Look up JavaScript operators and their behavior. |
 | [JS for React](https://kentcdodds.com/blog/javascript-to-know-for-react) | Review JavaScript concepts commonly needed when building React apps. |
-| [React with TypeScript](https://devtut.github.io/typescript/using-typescript-with-react-js-native.html#reactjs-component-written-in-typescript) | Examples of using TypeScript with React components. |
 | [JS Algorithms](https://github.com/trekhleb/javascript-algorithms) | JavaScript implementations and explanations of algorithms and data structures. |
 | [JavaScript in Georgian](https://webschool.ge/js/1289) | JavaScript learning material in Georgian. |
 | [Algorithms in Georgian](https://www.aiasoft.ge/tutorials) | Algorithm tutorials in Georgian. |
@@ -158,7 +154,6 @@ Build web interfaces with reusable components, frameworks, and starter templates
 | --- | --- |
 | [Visx](https://airbnb.io/visx/) | Composable React primitives for data visualization. |
 | [PrimeReact](https://primereact.org/) | React UI component library for application interfaces. |
-| [React Router](https://reactrouter.com/en/main) | Routing and navigation for React applications. |
 | [Material UI](https://mui.com/) | React component library based on Material Design. |
 | [Ant Design](https://ant.design/) | Design system and component library for enterprise interfaces. |
 | [Headless UI](https://headlessui.com/) | Unstyled accessible UI components for building custom interfaces. |
@@ -197,7 +192,6 @@ Build web interfaces with reusable components, frameworks, and starter templates
 | [Free CSS](https://www.free-css.com/free-css-templates) | Explore CSS-based website templates. |
 | [StartBootstrap](https://startbootstrap.com/template/sb-admin) | Bootstrap-based admin dashboard starter template. |
 | [HTML Design](https://html.design/) | Browse HTML website templates and themes. |
-| [HTML5xCSS3](https://www.html5xcss3.com/c/free-website-templates) | Explore HTML5 and CSS3 website templates. |
 | [CSS Author](https://cssauthor.com/free-responsive-html5-css3-website-templates/) | Collection of responsive HTML5 and CSS3 website templates. |
 
 <a name="design-and-visual-tools"></a>
@@ -275,7 +269,6 @@ Find visual inspiration and generate design assets and CSS effects for web inter
 | --- | --- |
 | [Blush](https://blush.design/collections/ncvOzDOOfTq3GnVevYVz/go-green-illustrations) | Combine customizable illustration elements for design projects. |
 | [Open Peeps](https://www.openpeeps.com/) | Mix and match illustrated characters and poses. |
-| [Smash Illustrations](https://usesmash.com/) | Browse illustration assets for digital designs. |
 | [Open Doodles](https://www.opendoodles.com/) | Browse hand-drawn illustration assets. |
 | [Avataaars Generator](https://getavataaars.com/?topType=LongHairBob) | Create customizable illustrated avatars. |
 
@@ -322,12 +315,10 @@ Find visual inspiration and generate design assets and CSS effects for web inter
 | [SVG Patterns from Philip Rogers](https://philiprogers.com/svgpatterns/) | Explore repeatable SVG patterns. |
 | [Paaatterns](https://products.ls.graphics/paaatterns/preview.html) | Browse vector pattern assets for digital designs. |
 | [Cool Backgrounds](https://coolbackgrounds.io/) | Generate and customize decorative backgrounds. |
-| [Patternify](http://www.patternify.com/) | Create repeatable pixel-based CSS patterns. |
 | [Plain Pattern](http://www.kennethcachia.com/plain-pattern/app/) | Build repeating visual patterns. |
 | [Patternico](https://patternico.com/) | Design repeated patterns from graphical elements. |
 | [pattern.css](https://bansal.io/pattern-css#triangles) | Use CSS classes to create decorative background patterns. |
 | [Get Waves](https://getwaves.io/) | Generate decorative SVG wave shapes. |
-| [Blobmaker](https://www.blobmaker.app/) | Generate organic SVG blob shapes. |
 | [Rad Lines](https://msurguy.github.io/rad-lines/) | Generate decorative radial line patterns. |
 
 <a name="Dividers"></a>
@@ -338,7 +329,6 @@ Find visual inspiration and generate design assets and CSS effects for web inter
 | --- | --- |
 | [Wave Border Generator](https://wavier.art/) | Create wavy section borders and dividers. |
 | [Shape Divider](https://www.shapedivider.app/) | Generate shape dividers for web sections. |
-| [Haikei](https://app.haikei.app/) | Generate customizable decorative SVG shapes. |
 | [CSS Separator](https://wweb.dev/resources/css-separator-generator/) | Create CSS-based section separators. |
 
 <a name="CSSAnimations"></a>
@@ -351,7 +341,6 @@ Find visual inspiration and generate design assets and CSS effects for web inter
 | [CodePen](https://codepen.io/trending) | Explore community frontend code examples and experiments. |
 | [77 CSS Animation Examples](https://freefrontend.com/css-animation-examples/) | Browse CSS animation examples for interface inspiration. |
 | [HubSpot: CSS Animation Examples](https://blog.hubspot.com/website/css-animation-examples) | Explore creative CSS animation examples. |
-| [Avada: CSS Animation Examples](https://blog.avada.io/css/animation-examples) | Browse CSS animation ideas and examples. |
 | [Animista](https://animista.net/) | Preview and generate CSS animation declarations. |
 | [Draggable](https://shopify.github.io/draggable/) | JavaScript library for drag-and-drop interactions. |
 | [Block Revealers](https://tympanus.net/Development/BlockRevealers/index.html) | Example of animated block reveal effects. |
@@ -368,10 +357,8 @@ Find visual inspiration and generate design assets and CSS effects for web inter
 | [CSS Generator: Box Shadow](https://cssgenerator.org/box-shadow-css-generator.html) | Create and adjust CSS box shadows. |
 | [CSSmatic](https://www.cssmatic.com/box-shadow) | Generate CSS shadows visually. |
 | [HTML CSS JS: Box Shadow](https://html-css-js.com/css/generator/box-shadow/) | Build CSS box shadows and copy the result. |
-| [HTML CSS Freebies: Multiple Shadows](https://htmlcssfreebies.com/box-shadow-generator-multiple/) | Generate multiple layered CSS box shadows. |
 | [Neumorphism](https://neumorphism.io/#e0e0e0) | Generate soft neumorphic interface styles and shadows. |
 | [Josh Comeau's Shadow Palette Generator](https://www.joshwcomeau.com/shadow-palette/) | Create coordinated CSS shadow palettes. |
-| [CSS3 Studio](http://css3studio.com/page-css3/css-box-shadow.php) | Generate CSS box-shadow styles. |
 | [CSS Portal](https://www.cssportal.com/css3-box-shadow-generator/) | Preview and generate CSS styles for interfaces. |
 | [Webcode Drop Shadow](https://webcode.tools/generators/css/drop-shadow) | Generate CSS drop-shadow filter declarations. |
 
