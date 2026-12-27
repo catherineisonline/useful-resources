@@ -387,6 +387,7 @@ Resources for checking application behavior, cross-browser compatibility and acc
 | [Jest Cheatsheet](https://github.com/sapegin/jest-cheat-sheet) | Reference Jest assertions, mocks and test structure. |
 | [WAI-ARIA 1.2 Cheat Sheet](https://www.digitala11y.com/wai-aria-1-1-cheat-sheet/) | Reference WAI-ARIA roles, states and properties. |
 | [Colorable](https://colorable.jxnblk.com/) | Compare foreground and background colors for contrast. |
+| [AgencyX Colour Contrast Checker](https://agencyx.dev/tools/colour-contrast-checker) | Check a text and background pair against WCAG AA and AAA, and get the nearest text color that passes when it fails. |
 
 ### Performance & web quality
 
