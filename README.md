@@ -411,6 +411,7 @@ Work with sample data, API integrations and protocol references.
 | Resource | Useful for |
 | --- | --- |
 | [Dummy JSON](https://dummyjson.com/docs) | Mock REST endpoints and example JSON data for development and testing. |
+| [AllRatesToday Open API](https://allratestoday.com/open-api/) | Build and test currency features with real central-bank exchange rates in JSON, without a key. |
 | [Mockaroo](https://www.mockaroo.com/) | Generate synthetic datasets for development and testing. |
 
 ### Screenshot APIs
