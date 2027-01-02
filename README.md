@@ -231,6 +231,7 @@ Find visual inspiration and generate design assets and CSS effects for web inter
 | [Color Box](https://colorbox.io/) | Build structured color palettes and color scales. |
 | [ColorZilla](http://www.colorzilla.com/) | Pick colors from web pages and explore color values. |
 | [AI Color](https://www.bairesdev.com/tools/ai-colors) | Generate color palettes with AI assistance. |
+| [PageFacet Website Color Palette](https://pagefacet.dev/tools/website-color-palette) | Extract a live site’s background, surface, text, muted and accent colors as CSS variables. |
 
 <a name="GradientGenerators"></a>
 
